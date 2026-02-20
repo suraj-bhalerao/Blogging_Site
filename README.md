@@ -1,4 +1,4 @@
-# Personal Blogging Platform
+# Personal Blogging Platform -- 
 
 A production-ready, fully distributed blogging website built with Next.js, featuring Static Site Generation (SSG), Markdown support, and a responsive design.
 
@@ -53,3 +53,9 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 - `npm run build`: Builds the application for production.
 - `npm run start`: Starts the production server.
 - `npm run lint`: Runs ESLint to check for code quality issues.
+## Repository Notes
+
+- Last reviewed: 2026-02-20
+- Scope: learning and practice focused implementation
+- Suggested next update: add setup/run steps for new contributors
+
